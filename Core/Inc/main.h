@@ -39,6 +39,7 @@ extern "C" {
 #include "stm32wl3x_ll_gpio.h"
 #include "stm32wl3x_ll_pwr.h"
 #include "stm32wl3x_ll_dma.h"
+#include "stm32wl3x_ll_mrsubg.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */

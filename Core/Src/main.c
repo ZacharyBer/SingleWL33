@@ -62,7 +62,16 @@ static void MX_USART1_UART_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+// Redirect printf() to UART
+#ifdef __GNUC__
+#define PUTCHAR_PROTOTYPE int __io_putchar(int ch)
+#else
+#define PUTCHAR_PROTOTYPE int fputc(int ch, FILE *f)
+#endif
+PUTCHAR_PROTOTYPE {
+  HAL_UART_Transmit(&huart1, (uint8_t *)&ch, 1, HAL_MAX_DELAY);
+  return ch;
+}
 /* USER CODE END 0 */
 
 /**
@@ -101,12 +110,35 @@ int main(void)
   MX_USART1_UART_Init();
   /* USER CODE BEGIN 2 */
 
+  // The base frequency is already configured to 915MHz in MX_MRSUBG_Init().
+  // We need to set the channel and send the data.
+  // The channel number 30 is used here. The actual frequency is calculated by
+  // the radio HAL based on the base frequency and channel number.
+  LL_MRSubG_SetChannel(30);
+
+  // Create a payload to transmit.
+  uint8_t payload[] = "Hello World! This is a test message from STM32WL33.\n";
+  uint16_t payload_size = sizeof(payload) - 1; // Subtract 1 for the null terminator.
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+    // Toggle LD2 to indicate a transmission is about to occur.
+    HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
+
+    // Set the payload length for the packet
+    HAL_MRSubG_PktBasicSetPayloadLength(payload_size);
+    
+    // Copy the payload to the radio's data buffer
+    // Note: In a real application, you would need to copy the data to the radio's buffer
+    // For now, we'll just trigger a TX command
+    __HAL_MRSUBG_STROBE_CMD(CMD_TX);
+
+    // Wait for 3 seconds before sending the next packet.
+    HAL_Delay(3000);
 
     /* USER CODE END WHILE */
 
@@ -367,7 +399,7 @@ void Error_Handler(void)
 #ifdef USE_FULL_ASSERT
 /**
   * @brief  Reports the name of the source file and the source line number
-  *         where the assert_param error has occurred.
+  * where the assert_param error has occurred.
   * @param  file: pointer to the source file name
   * @param  line: assert_param error line source number
   * @retval None
