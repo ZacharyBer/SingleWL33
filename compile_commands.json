@@ -1,0 +1,158 @@
+[
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o CMakeFiles/SingleWL33.dir/Core/Src/main.c.o -c /Users/zachary/STtest/SingleWL33/Core/Src/main.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Core/Src/main.c",
+  "output": "CMakeFiles/SingleWL33.dir/Core/Src/main.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o CMakeFiles/SingleWL33.dir/Core/Src/stm32wl3x_it.c.o -c /Users/zachary/STtest/SingleWL33/Core/Src/stm32wl3x_it.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Core/Src/stm32wl3x_it.c",
+  "output": "CMakeFiles/SingleWL33.dir/Core/Src/stm32wl3x_it.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o CMakeFiles/SingleWL33.dir/Core/Src/stm32wl3x_hal_msp.c.o -c /Users/zachary/STtest/SingleWL33/Core/Src/stm32wl3x_hal_msp.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Core/Src/stm32wl3x_hal_msp.c",
+  "output": "CMakeFiles/SingleWL33.dir/Core/Src/stm32wl3x_hal_msp.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o CMakeFiles/SingleWL33.dir/Core/Src/sysmem.c.o -c /Users/zachary/STtest/SingleWL33/Core/Src/sysmem.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Core/Src/sysmem.c",
+  "output": "CMakeFiles/SingleWL33.dir/Core/Src/sysmem.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o CMakeFiles/SingleWL33.dir/Core/Src/syscalls.c.o -c /Users/zachary/STtest/SingleWL33/Core/Src/syscalls.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Core/Src/syscalls.c",
+  "output": "CMakeFiles/SingleWL33.dir/Core/Src/syscalls.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o CMakeFiles/SingleWL33.dir/startup_stm32wl3xx.s.o -c /Users/zachary/STtest/SingleWL33/startup_stm32wl3xx.s",
+  "file": "/Users/zachary/STtest/SingleWL33/startup_stm32wl3xx.s",
+  "output": "CMakeFiles/SingleWL33.dir/startup_stm32wl3xx.s.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32wl3x.c.o -c /Users/zachary/STtest/SingleWL33/Core/Src/system_stm32wl3x.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Core/Src/system_stm32wl3x.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32wl3x.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_cortex.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_cortex.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_cortex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_cortex.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc_ex.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc_ex.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc_ex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_rcc_ex.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash_ex.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash_ex.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash_ex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_flash_ex.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_gpio.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_gpio.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_gpio.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_gpio.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_dma.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_dma.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_dma.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_dma.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr_ex.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr_ex.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr_ex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_pwr_ex.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_mrsubg.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_mrsubg.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_mrsubg.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_mrsubg.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_utils.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_utils.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_utils.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_utils.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim_ex.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim_ex.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim_ex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_tim_ex.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart_ex.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart_ex.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart_ex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_uart_ex.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart_ex.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart_ex.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart_ex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_hal_usart_ex.c.o"
+},
+{
+  "directory": "/Users/zachary/STtest/SingleWL33",
+  "command": "/usr/bin/cc -DDEBUG -DSTM32WL3XX -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DUSE_NUCLEO_64 -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Core/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/STM32WL3x_HAL_Driver/Inc/Legacy -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/BSP/STM32WL3x-Nucleo -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32WL3X/Include -I/Users/zachary/STtest/SingleWL33/cmake/stm32cubemx/../../Drivers/CMSIS/Include -g -std=gnu11 -arch arm64 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/BSP/STM32WL3x-Nucleo/stm32wl3x_nucleo.c.o -c /Users/zachary/STtest/SingleWL33/Drivers/BSP/STM32WL3x-Nucleo/stm32wl3x_nucleo.c",
+  "file": "/Users/zachary/STtest/SingleWL33/Drivers/BSP/STM32WL3x-Nucleo/stm32wl3x_nucleo.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/BSP/STM32WL3x-Nucleo/stm32wl3x_nucleo.c.o"
+}
+]
